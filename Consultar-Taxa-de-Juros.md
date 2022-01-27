@@ -1,0 +1,1 @@
+* **Endpoint:** _v1/Juros/consultar_
